@@ -54,13 +54,12 @@ Calculator/
 | Backspace  | Delete last character |
 | Esc        | Clear display         |
 
-## 📸 Preview
 
-*Add a screenshot of your calculator here.*
+
 
 ## 🌐 Live Demo
 
-**Live Website:** anshibasiccalculator.netlify.app
+**Live Website:**https://anshibasiccalculator.netlify.app/
 
 ## 🤝 Contributing
 
